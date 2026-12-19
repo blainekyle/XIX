@@ -23,3 +23,9 @@ Connect a controller and press any button (or click anywhere) to initialize the 
 - **Stick Clicks (`L3` / `R3`)**: Synthesized membrane kick (`L3`) and metallic cymbal (`R3`).
 - **Analog Triggers (`LT` / `RT`)**: Smooth +/-1200-cent pitch-bend detuning with live vertical HUD meters.
 - **Built-In Metronome & Clip Loop Timeline**: Adjustable `40–240 BPM`, volume, pitch, and `Attack / Sustain / Release` envelope sliders, plus event recording into draggable timeline clips.
+
+---
+
+## License
+
+Released under the [GNU General Public License v3.0](LICENSE).
